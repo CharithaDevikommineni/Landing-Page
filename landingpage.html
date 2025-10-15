@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Pastel Theme</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #fdf6f0; /* soft pastel cream */
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #a2d2ff; /* pastel blue */
+      color: #333;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #3a3a3a;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .nav-links a:hover {
+      color: #6a4c93; /* pastel purple */
+    }
+
+    .btn {
+      background-color: #ffafcc; /* pastel pink */
+      padding: 10px 20px;
+      border-radius: 25px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background-color: #ffc8dd; /* lighter pastel pink */
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to right, #bde0fe, #caffbf); /* pastel blue-green gradient */
+      color: #333;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero-content h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #3a3a3a;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    /* Features */
+    .features {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .features h2 {
+      margin-bottom: 40px;
+      color: #6a4c93; /* pastel purple heading */
+    }
+
+    .feature-boxes {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      background: #fff0f6; /* light pastel pink */
+      border-radius: 15px;
+      padding: 30px;
+      width: 300px;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .box:hover {
+      background: #e0fbfc; /* pastel blue hover */
+      transform: translateY(-5px);
+    }
+
+    .box h3 {
+      color: #3a3a3a;
+      margin-bottom: 10px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #bde0fe;
+      color: #333;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">MyLanding</h1>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#get-started" class="btn">Get Started</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2>Build Your Dream Website</h2>
+      <p>Learn, create, and innovate with simple HTML and CSS. Design pages that inspire!</p>
+      <a href="#features" class="btn">Explore More</a>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2>Our Features</h2>
+    <div class="feature-boxes">
+      <div class="box">
+        <h3>Easy to Learn</h3>
+        <p>Understand the basics of web design with simple HTML and CSS concepts.</p>
+      </div>
+      <div class="box">
+        <h3>Creative Design</h3>
+        <p>Customize layouts, colors, and fonts to express your creativity freely.</p>
+      </div>
+      <div class="box">
+        <h3>Responsive Layout</h3>
+        <p>Make your site look great on all devices — mobile, tablet, and desktop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>© 2025 MyLanding | Designed by You</p>
+  </footer>
+
+</body>
+</html>
